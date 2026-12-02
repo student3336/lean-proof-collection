@@ -1,0 +1,129 @@
+Lean (version 4.16.0, x86_64-unknown-linux-gnu, commit 128a1e6b0a82, Release)
+108 Lean files, no forbidden tokens. Source digest (SHA-256) 22a795fd8343dc384bd167ccdc912e7fcdabff247e60892ea9cef77edbe101b2
+PASS IMark
+PASS Table
+PASS Support
+PASS Tables235.Data
+PASS Witness25
+PASS Witness23
+PASS Residues23.B0
+PASS Residues23.B12
+PASS Residues23.B24
+PASS Case23
+PASS Witness34
+PASS Residues235.B100
+PASS Residues235.B0
+PASS Residues235.B125
+PASS Residues235.B150
+PASS Residues235.B175
+PASS Residues235.B225
+PASS Residues235.B200
+PASS Residues235.B25
+PASS Residues235.B250
+PASS Residues235.B275
+PASS Residues235.B300
+PASS Residues235.B325
+PASS Residues235.B350
+PASS Residues235.B400
+PASS Residues235.B375
+PASS Residues235.B425
+PASS Residues235.B450
+PASS Residues235.B475
+PASS Residues235.B50
+PASS Residues235.B500
+PASS Residues235.B550
+PASS Residues235.B525
+PASS Residues235.B575
+PASS Residues235.B600
+PASS Residues235.B625
+PASS Residues235.B650
+PASS Residues235.B675
+PASS Residues235.B725
+PASS Residues235.B700
+PASS Residues235.B75
+PASS Residues235.B750
+PASS Residues235.B775
+PASS Residues235.B825
+PASS Residues235.B800
+PASS Residues235.B850
+PASS Residues25.B0
+PASS Residues25.B20
+PASS Residues25.B40
+PASS Residues235.B875
+PASS Residues25.B60
+PASS Residues25.B80
+PASS Case25
+PASS Residues34.B120
+PASS Residues34.B0
+PASS Residues34.B24
+PASS Residues34.B48
+PASS Residues34.B72
+PASS Residues35.B0
+PASS Residues34.B96
+PASS Residues35.B100
+PASS Case34
+PASS Residues35.B125
+PASS Residues35.B150
+PASS Residues35.B175
+PASS Residues35.B200
+PASS Residues35.B25
+PASS Residues35.B50
+PASS Residues35.B75
+PASS Residues45.B0
+PASS Residues45.B125
+PASS Residues45.B150
+PASS Residues45.B100
+PASS Residues45.B175
+PASS Residues45.B200
+PASS Residues45.B25
+PASS Residues45.B225
+PASS Residues45.B250
+PASS Residues45.B275
+PASS Residues45.B300
+PASS Residues45.B350
+PASS Residues45.B325
+PASS Residues45.B375
+PASS Residues45.B50
+PASS Residues45.B75
+PASS Tables235.B0
+PASS Tables235.B104
+PASS Tables235.B112
+PASS Tables235.B120
+PASS Tables235.B16
+PASS Tables235.B32
+PASS Tables235.B24
+PASS Tables235.B40
+PASS Tables235.B48
+PASS Tables235.B56
+PASS Tables235.B64
+PASS Tables235.B72
+PASS Tables235.B8
+PASS Tables235.B80
+PASS Tables235.B88
+PASS Tables235.B96
+PASS Witness235
+PASS Case235
+PASS Witness35
+PASS Witness45
+PASS Case35
+PASS Case45
+PASS Results
+IMark.SharpBounds.sharp23 [propext, Classical.choice, Quot.sound]
+IMark.SharpBounds.recovers23 [propext, Classical.choice, Quot.sound]
+IMark.Witness23.witness [propext, Quot.sound]
+IMark.SharpBounds.sharp25 [propext, Classical.choice, Quot.sound]
+IMark.SharpBounds.recovers25 [propext, Classical.choice, Quot.sound]
+IMark.Witness25.witness [propext, Quot.sound]
+IMark.SharpBounds.sharp34 [propext, Classical.choice, Quot.sound]
+IMark.SharpBounds.recovers34 [propext, Classical.choice, Quot.sound]
+IMark.Witness34.witness [propext, Quot.sound]
+IMark.SharpBounds.sharp35 [propext, Classical.choice, Quot.sound]
+IMark.SharpBounds.recovers35 [propext, Classical.choice, Quot.sound]
+IMark.Witness35.witness [propext, Quot.sound]
+IMark.SharpBounds.sharp45 [propext, Classical.choice, Quot.sound]
+IMark.SharpBounds.recovers45 [propext, Classical.choice, Quot.sound]
+IMark.Witness45.witness [propext, Quot.sound]
+IMark.SharpBounds.sharp235 [propext, Classical.choice, Quot.sound]
+IMark.SharpBounds.recovers235 [propext, Classical.choice, Quot.sound]
+IMark.Witness235.witness [propext, Quot.sound]
+PASS all 18 declarations, empty initial object directory.

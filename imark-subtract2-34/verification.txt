@@ -1,0 +1,5 @@
+Lean (version 4.16.0, x86_64-unknown-linux-gnu, commit 128a1e6b0a82, Release)
+'StrideTwo34.bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StrideTwo34.recover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StrideTwo34.witness' depends on axioms: [propext, Quot.sound]
+PASS: three declarations, placeholder and axiom audits.

@@ -1,0 +1,60 @@
+name: Verify Lean proof collection
+on: [push, pull_request, workflow_dispatch]
+permissions:
+  contents: read
+jobs:
+  verify:
+    name: Verify ${{ matrix.project }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    strategy:
+      fail-fast: false
+      matrix:
+        project:
+          - number-theory
+          - leaper-local-rule
+          - smooth-bispecial
+          - imark-even-divisors
+          - imark-six-sharp-bounds
+          - imark-subtract2-23
+          - imark-subtract2-34
+          - imark-subtract3-23
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install elan
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y elan
+      - name: Build and audit
+        shell: bash
+        env:
+          PROJECT: ${{ matrix.project }}
+        run: |
+          cd "$PROJECT"
+          if [[ "$PROJECT" == imark-six-sharp-bounds ]]; then
+            unzip -q source.zip
+            cd imark-six-sharp-bounds
+          fi
+          elan toolchain install "$(cat lean-toolchain)"
+          case "$PROJECT" in
+            number-theory)
+              lake exe cache get Mathlib.Data.Rat.Defs Mathlib.Tactic.FieldSimp Mathlib.Tactic.Ring Mathlib.Tactic.NormNum Mathlib.Tactic.LinearCombination
+              lake build
+              bash scripts/check-proof.sh
+              ;;
+            imark-six-sharp-bounds) python3 verify.py --jobs 2 ;;
+            imark-subtract2-23|imark-subtract2-34) python3 verify.py ;;
+            imark-even-divisors)
+              if grep -En '\b(sorry|admit|native_decide|axiom)\b' IMark.lean; then exit 1; fi
+              lean -DwarningAsError=true IMark.lean | tee audit.txt
+              python3 - <<'PY'
+          from pathlib import Path
+          import re
+          report = Path("audit.txt").read_text()
+          records = re.findall(r"'IMark\.(\w+)' depends on axioms: \[([^\]]*)\]", report)
+          assert {name for name, _ in records} == {"classification", "paper_example", "recovers_grundy"}
+          assert all(set(used.split(", ")) <= {"propext", "Classical.choice", "Quot.sound"} for _, used in records)
+          PY
+              ;;
+            *) bash verify.sh ;;
+          esac

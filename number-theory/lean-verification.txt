@@ -1,0 +1,7 @@
+'ErdosGraham261.arbitrarily_large_counts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ErdosGraham261.rational_seven_solutions' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ErdosGraham261.rational_arbitrarily_large_counts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos302LayerTwo.rational_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos302LayerTwo.rational_sharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos302LayerTwo.rational_scaled_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos302LayerTwo.extremizer_sandwich' depends on axioms: [propext, Classical.choice, Quot.sound]

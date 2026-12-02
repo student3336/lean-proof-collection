@@ -1,0 +1,11 @@
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+'IMark323.convergence' depends on axioms: [propext, Quot.sound]
+'IMark323.correct_from24' depends on axioms: [propext, Quot.sound]
+'IMark323.witness_values' depends on axioms: [propext, Quot.sound]
+'IMark323.lower_bound' depends on axioms: [propext, Quot.sound]
+'IMark323.sharp24' depends on axioms: [propext, Quot.sound]
+All five headline declarations passed the axiom audit.
+
+real	1m4.651s
+user	1m7.240s
+sys	0m5.099s

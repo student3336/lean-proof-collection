@@ -1,0 +1,6 @@
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+'SmoothBispecial.big_strong' depends on axioms: [propext, Quot.sound]
+'SmoothBispecial.small_neutral' depends on axioms: [propext, Quot.sound]
+'SmoothBispecial.literal_counterexample' depends on axioms: [propext, Quot.sound]
+'SmoothBispecial.not_all_bispecial_separation' depends on axioms: [propext, Quot.sound]
+All four headline declarations passed the axiom audit.
