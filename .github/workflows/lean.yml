@@ -19,6 +19,10 @@ jobs:
           - imark-subtract2-23
           - imark-subtract2-34
           - imark-subtract3-23
+          - imark-subtract2-34-exact18
+          - imark-subtract12-23-exact21
+          - imark-conjecture4-density
+          - imark-conjecture4-odd5-7
     steps:
       - uses: actions/checkout@v4
       - name: Install elan
@@ -43,7 +47,7 @@ jobs:
               bash scripts/check-proof.sh
               ;;
             imark-six-sharp-bounds) python3 verify.py --jobs 2 ;;
-            imark-subtract2-23|imark-subtract2-34) python3 verify.py ;;
+            imark-subtract2-23|imark-subtract2-34|imark-subtract2-34-exact18|imark-subtract12-23-exact21|imark-conjecture4-density|imark-conjecture4-odd5-7) python3 verify.py ;;
             imark-even-divisors)
               if grep -En '\b(sorry|admit|native_decide|axiom)\b' IMark.lean; then exit 1; fi
               lean -DwarningAsError=true IMark.lean | tee audit.txt

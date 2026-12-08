@@ -1,0 +1,7 @@
+issues "2503.23196" (0, [])
+issues "Grundy" "i-Mark" "convergence" (0, [])
+repositories "i-MARK" subtraction (1, ['https://github.com/ofriman/i-MARK'])
+commits "Grundy" "i-Mark" convergence (0, [])
+commits "2503.23196" (0, [])
+crossref A convergence technique for the game i-Mark ['10.4324/9780203869468-33', '10.1016/0021-8928(70)90058-4', '10.1016/j.tcs.2025.115557', '10.1109/tsc.2024.3470313', '10.1016/j.tcs.2016.03.002']
+openalex https://api.openalex.org/works/https://doi.org/10.1016/j.tcs.2025.115557 ('A convergence technique for the game i -MARK', 0)

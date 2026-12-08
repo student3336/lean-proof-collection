@@ -1,0 +1,97 @@
+[
+  [
+    "commits \"i-Mark\" \"Grundy\" \"density\"",
+    "https://api.github.com/search/commits?q=%22i-Mark%22%20%22Grundy%22%20%22density%22",
+    [
+      0,
+      []
+    ]
+  ],
+  [
+    "commits \"i-Mark\" \"Conjecture 4\"",
+    "https://api.github.com/search/commits?q=%22i-Mark%22%20%22Conjecture%204%22",
+    [
+      0,
+      []
+    ]
+  ],
+  [
+    "commits \"Friman\" \"Nivasch\" \"density\"",
+    "https://api.github.com/search/commits?q=%22Friman%22%20%22Nivasch%22%20%22density%22",
+    [
+      0,
+      []
+    ]
+  ],
+  [
+    "issues \"i-Mark\" \"Grundy\" \"density\"",
+    "https://api.github.com/search/issues?q=is%3Apr%20%22i-Mark%22%20%22Grundy%22%20%22density%22",
+    [
+      0,
+      []
+    ]
+  ],
+  [
+    "issues \"i-Mark\" \"Conjecture 4\"",
+    "https://api.github.com/search/issues?q=is%3Apr%20%22i-Mark%22%20%22Conjecture%204%22",
+    [
+      14427718,
+      [
+        [
+          "https://github.com/vjvivekvj/mergetest/pull/4",
+          "change from f4"
+        ],
+        [
+          "https://github.com/Gsync/memorygame/pull/4",
+          "Bump json5 and react-scripts"
+        ],
+        [
+          "https://github.com/FountainMC/FountainAPI/pull/4",
+          "Stuff."
+        ],
+        [
+          "https://github.com/LondonJavaCommunity/JavaTesting/pull/4",
+          "Initial up to part of S02_Hamcrest"
+        ],
+        [
+          "https://github.com/Omoruyis/dashboard/pull/4",
+          "Bump shell-quote and react-scripts"
+        ]
+      ]
+    ]
+  ],
+  [
+    "issues \"Friman\" \"Nivasch\" \"density\"",
+    "https://api.github.com/search/issues?q=is%3Apr%20%22Friman%22%20%22Nivasch%22%20%22density%22",
+    [
+      0,
+      []
+    ]
+  ],
+  [
+    "OpenAlex",
+    "https://api.openalex.org/works?search=i-Mark%20Grundy%20density%20subtraction%20division%20game&per_page=5",
+    "HTTP Error 429: Too Many Requests"
+  ],
+  [
+    "Crossref",
+    "https://api.crossref.org/works?rows=5&query.bibliographic=Some%20i-Mark%20games%20Friman%20Nivasch",
+    [
+      [
+        "Some i-Mark games"
+      ],
+      [
+        "More on the Sprague\u2013Grundy function for Wythoff\u2019s game"
+      ],
+      [
+        "A convergence technique for the game\n                    <mml:math xmlns:mml=\"http://www.w3.org/1998/Math/MathML\" altimg=\"si9.svg\">\n                      <mml:mrow>\n                        <mml:mi>i</mml:mi>\n                        <mml:mi>-MARK</mml:mi>\n                      </mml:mrow>\n                    </mml:math>"
+      ],
+      [
+        "Global Shell Games: Experiments in Transnational Relations, Crime, and Terrorism"
+      ],
+      [
+        "\u201cNot Only for a Celebration of Competitive Overwatch but Also for National Pride\u201d: Sportificating the Overwatch World Cup 2016"
+      ]
+    ]
+  ]
+]

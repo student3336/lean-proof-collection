@@ -1,0 +1,7 @@
+Lean (version 4.16.0, x86_64-unknown-linux-gnu, commit 128a1e6b0a82, Release)
+'TwoSubtractions.shape' depends on axioms: [propext, Quot.sound]
+'TwoSubtractions.large15' depends on axioms: [propext, Quot.sound]
+'TwoSubtractions.upper21' depends on axioms: [propext, Quot.sound]
+'TwoSubtractions.witness' depends on axioms: [propext, Quot.sound]
+'TwoSubtractions.sharp21' depends on axioms: [propext, Quot.sound]
+PASS: five declarations, placeholder and axiom audits.

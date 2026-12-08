@@ -1,5 +1,7 @@
 # A uniform convergence bound of 22 for subtraction 2 and divisors 3,4
 
+> **Superseded:** the sharp bound is now [exactly 18](../imark-subtract2-34-exact18/). This earlier partial certificate remains for reference.
+
 论文的实验值为 18。本包证明最小常数介于 18 和 22 之间。若堆大小模 12 余 3 或模 16 余 4，除以 3 或 4 可到达模 4 余 1 的奇数，故整除后继包含零。若模 12 余 5，或模 4 余 2 且不能被 3 整除，则无合法除数。按起点模 48 的余数逐一检查，每条轨迹的前十一次更新必依次遇到上述两类位置。这给出统一上界 22。起点 3，种子 (0,0)、(0,1) 在偏移 17，即堆大小 20，分别给出 2、1，故统一上界至少为 18。
 
 ## 证明与原文约定

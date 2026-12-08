@@ -1,0 +1,32 @@
+[
+  [
+    "issues\"i-Mark\" \"S3D5\"",
+    "https://api.github.com/search/issues?q=is%3Apr%20%22i-Mark%22%20%22S3D5%22",
+    "<urlopen error Tunnel connection failed: 403 Forbidden>"
+  ],
+  [
+    "issues\"Friman\" \"Nivasch\" \"orbit\"",
+    "https://api.github.com/search/issues?q=is%3Apr%20%22Friman%22%20%22Nivasch%22%20%22orbit%22",
+    "<urlopen error Tunnel connection failed: 403 Forbidden>"
+  ],
+  [
+    "issues\"i-Mark\" \"subtract three\" \"divide\"",
+    "https://api.github.com/search/issues?q=is%3Apr%20%22i-Mark%22%20%22subtract%20three%22%20%22divide%22",
+    "<urlopen error Tunnel connection failed: 403 Forbidden>"
+  ],
+  [
+    "commits\"i-Mark\" \"S3D5\"",
+    "https://api.github.com/search/commits?q=%22i-Mark%22%20%22S3D5%22",
+    "<urlopen error Tunnel connection failed: 403 Forbidden>"
+  ],
+  [
+    "commits\"Friman\" \"Nivasch\" \"orbit\"",
+    "https://api.github.com/search/commits?q=%22Friman%22%20%22Nivasch%22%20%22orbit%22",
+    "<urlopen error Tunnel connection failed: 403 Forbidden>"
+  ],
+  [
+    "commits\"i-Mark\" \"subtract three\" \"divide\"",
+    "https://api.github.com/search/commits?q=%22i-Mark%22%20%22subtract%20three%22%20%22divide%22",
+    "<urlopen error Tunnel connection failed: 403 Forbidden>"
+  ]
+]

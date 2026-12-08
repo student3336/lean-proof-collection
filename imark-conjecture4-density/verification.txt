@@ -1,0 +1,16 @@
+Lean (version 4.16.0, x86_64-unknown-linux-gnu, commit 128a1e6b0a82, Release)
+$ lean -DwarningAsError=true -o Game.olean Game.lean
+$ lean -DwarningAsError=true -o Family.olean Family.lean
+'Density.familyParity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Density.progression' depends on axioms: [propext, Classical.choice, Quot.sound]
+$ lean -DwarningAsError=true -o General.olean General.lean
+$ lean -DwarningAsError=true -o Result.olean Result.lean
+'Density.familyParity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Density.progression' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Density.familyScaling' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Density.allFrequencies' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Density.familyOutside' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Density.counterexampleDensity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Density.four' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Density.eight' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS: 4 clean modules, 8 audited declarations, no placeholders.
